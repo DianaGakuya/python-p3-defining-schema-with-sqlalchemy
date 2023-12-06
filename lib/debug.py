@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+import lib.session
 from sqlalchemy import create_engine
 
 from sqlalchemy_sandbox import Student
